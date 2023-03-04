@@ -8,7 +8,7 @@ first step I went to see the hex bytes to this file, I used **BLESS** command
 ![03](https://user-images.githubusercontent.com/126258660/222917280-0e161bbf-f79a-493a-97f7-31a8785491f6.png)
 When I investigate on image's hex bytes, I notice (37)hex duplicated as column by column, 
 so we try to remove the columns that's I point on, so I write this command **XXD -p -c1 > 2003.txt** to get all bytes line by line in notepad 
-then I wrote a PYTHON script to remove '37', and write in flag note to copy the output and put it in Cyber Chef, and finally render the hex bytes as IMAGE  
+then I wrote a PYTHON script to remove '37', and write in flag note to copy the output and put it in Cyber Chef, and finally render the hex bytes as IMAGE (https://gchq.github.io/CyberChef/)
 ![04](https://user-images.githubusercontent.com/126258660/222917561-b185da12-f7af-4a34-92a7-36770fa1c671.png)
 ![05](https://user-images.githubusercontent.com/126258660/222917614-1389414a-df7e-4846-b4f8-1a0f57ead3aa.png)
 ![06](https://user-images.githubusercontent.com/126258660/222917917-f0b217b5-3385-4990-a112-231ce8d2cb96.png)
